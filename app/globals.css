@@ -1,0 +1,3 @@
+/* Minimal global defaults. Your main styling lives inside the Portfolio component. */
+html, body { height: 100%; }
+body { margin: 0; background: #0b0f19; }
